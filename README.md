@@ -4,3 +4,5 @@
 [![Coverage Status](https://coveralls.io/repos/github/uw-it-aca/uw-restclients-sps-contacts/badge.svg?branch=main)](https://coveralls.io/github/uw-it-aca/uw-restclients-sps-contacts?branch=main)
 [![PyPi Version](https://img.shields.io/pypi/v/uw-restclients-sps-contacts.svg)](https://pypi.python.org/pypi/uw-restclients-sps-contacts)
 ![Python versions](https://img.shields.io/badge/python-3.11-blue.svg)
+
+-
