@@ -11,7 +11,7 @@ license = "Apache-2.0"
 authors = [
     {name = "UWIT Student & Educational Technology Services", email = "aca-it@uw.edu"}
 ]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "uw-restclients-core",
 ]
@@ -39,7 +39,6 @@ indent-style = "space"
 
 [tool.ruff.lint]
 ignore = [
-    "BLE001",
 ]
 
 [tool.coverage.run]
