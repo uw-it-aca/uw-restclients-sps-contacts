@@ -59,10 +59,10 @@ jobs:
         echo "checkout HEAD=$(git rev-parse HEAD)"
         git show -s --format='commit=%H%nparents=%P%nsubject=%s' HEAD
 
-          - name: Setup Python ${{ matrix.python-version }}
-            uses: actions/setup-python@v6
-            with:
-              python-version: ${{ matrix.python-version }}
+      - name: Setup Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
 
       - name: Install Dependencies
         run: |
